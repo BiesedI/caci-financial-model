@@ -4,9 +4,13 @@
 
 [Explore the live model](https://biesedi.github.io/caci-fpa-model/) · [Download Excel](https://biesedi.github.io/caci-fpa-model/CACI_FPA_Model.xlsx) · [View the Dashboard PDF](Dashboard.pdf) · [Read the variance memo](documents/Variance_Memo.pdf)
 
-**How much cash could CACI generate if growth slows and collections slip?** I built a quarterly three-statement forecast to help an FP&A manager challenge a revenue plan, identify funding needs and distinguish cash available for allocation from cash the company plans to hold.
+**How much credit would CACI need if its receivables facility expired and customers paid ten days later?** In my December 2026 stress case, cash falls to a **$72.5M deficit** before financing. A **$222.5M revolver draw** restores the $150.0M reserve. Quarter-end liquidity depends on borrowing. Weekly lows remain unknown.
 
-The Base case projects **$10,600.5M** of revenue for the year ending December 2027. Using September’s 2.1% organic growth rate in place of 5.0% reduces revenue by **$355.8M**. The near-term cash impact runs in the opposite direction because lower sales tie up less cash in receivables. That timing benefit can mask weaker earnings.
+**My recommendation** is to confirm access to the line before committing cash. Keep 5% organic growth as a provisional planning case and size spending commitments against 2.1% until program leads substantiate funded start dates, staffing and award timing.
+
+## What I built
+
+I reconstructed a quarterly three-statement model from public filings, traced how a cash plug concealed errors in an earlier model, and tested whether those errors could recur. I separated the six-month fiscal transition from full December years and modeled how receivables, principal payments and refinancing change cash requirements. The [defect log](documents/Defect_Log.pdf) and [variance memo](documents/Variance_Memo.pdf) show the technical investigation and the recommendation I would bring to management.
 
 [![Excel Dashboard comparing growth paths, operating margin, contracted work, debt, liquidity and cash flows](images/Dashboard.png)](Dashboard.pdf)
 
@@ -15,9 +19,24 @@ The Base case projects **$10,600.5M** of revenue for the year ending December 20
 | Question | Where to look | What to try |
 | --- | --- | --- |
 | How sensitive is the plan? | **Forecast** on the [live site](https://biesedi.github.io/caci-fpa-model/) | Switch between 5.0% and 2.1%. Follow revenue, profit and cash through 2030. |
-| What could force a draw on the credit line? | **Stress tests** | Choose the case where receivables funding ends and collections slip ten days. Compare the cash floor with the closing balance. |
+| What could force a draw on the credit line? | **Stress tests** | Choose the case where receivables funding ends and collections slip ten days. Compare cash before the draw, borrowing and unused capacity. |
 | How do the statements connect? | **Drivers → Schedules → Cash Flow → Balance Sheet** in Excel | Change the scenario in `Drivers!D6` on a copy. Trace receivables and debt to cash, then inspect **Checks**. |
-| How would I explain the result to management? | [Variance memo](documents/Variance_Memo.pdf) | Review the earnings and cash drivers and the distinction between filed results and the earlier internal forecast. |
+| How would I explain the result to management? | [Variance memo](documents/Variance_Memo.pdf) | Review the earnings and cash drivers and the distinction between filed results and an **UNVERIFIED** estimate from my earlier workbook. |
+
+## How to challenge the forecast
+
+| FY December 2027 | Base | Growth only | Full Downside |
+|---|---:|---:|---:|
+| Organic growth | 5.0% | 2.1% | 2.1% |
+| Sales | $10,600.5M | $10,244.8M | $10,244.8M |
+| Operating income | $980.3M | $937.4M | $886.2M |
+| Closing cash | $1,247.7M | $1,267.2M | $806.9M |
+
+The growth-only path starts FY27 with $20.6M more cash from the transition. Its year-end advantage narrows to $19.5M and reverses by FY30. Full Downside adds cost pressure, five collection days and loss of receivables funding. In Excel, switch **Drivers D6** to Upside and verify that the FY27 headline and Summary both show $10,872.9M.
+
+Base sales grow **6.0%** against calendar 2026, which combines three reported quarters and one estimate. The June 2026 remaining performance obligation cohort covers **40.5%** of the FY27 plan. The remaining $6,312.5M may include options and subsequent awards. Funded backlog increased from June to September, but the timing of work remains uncertain.
+
+Check **Summary rows 114–129** for funding and cost exposure. At FY26 mix, an unrecovered 0.5% cost overrun on fixed-price sales reduces EBIT by $16.1M. In a separate stress, losing 10% of sales outside the June cohort leaves $771.5M of EBIT if indirect costs stay fixed, versus $904.2M if those costs scale down.
 
 ## Methodology
 
@@ -38,6 +57,10 @@ The Base case projects **$10,600.5M** of revenue for the year ending December 20
 | Liquidity | $150M cash floor, 5.18% revolver cost | The floor drives borrowing. The model assumes refinancing at maturity and no discretionary cash deployment. |
 
 The site shows a snapshot of the recalculated workbook. Use Excel for custom assumptions. Presentation pages show USD millions and the statements use USD thousands. See the [model guide](documents/Model_Guide.pdf) for definitions and the quarterly update process.
+
+## Using the review materials
+
+The [model guide](documents/Model_Guide.pdf) covers ownership and the quarterly close. The [practice files and question bank](https://biesedi.github.io/caci-fpa-model/) are optional training material under Documents. The synthetic example is separate from the CACI forecast.
 
 ## Sources and scope
 
