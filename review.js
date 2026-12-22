@@ -12,4 +12,4 @@ function switchStress(){all('.scenario').forEach((a,j)=>a.hidden=j!==+select.val
 select.onchange=switchStress;switchStress();
 all('.stress').forEach(t=>{t.parentElement.tabIndex=0;t.parentElement.setAttribute('aria-label','Scenario results. Scroll horizontally for debt, gap and coverage.');t.parentElement.role='region'});
 
-all('[data-case]').forEach(btn=>btn.onclick=()=>{activate(tabs.findIndex(t=>t.getAttribute('aria-controls')==='stress'),true);select.value=btn.dataset.case;switchStress();select.focus({preventScroll:true});});
+all('[data-case]').forEach(btn=>btn.onclick=()=>{activate(tabs.findIndex(t=>t.getAttribute('aria-controls')==='stress'),true);select.value=btn.dataset.case;switchStress();select.scrollIntoView({block:"center"});select.focus({preventScroll:true});});

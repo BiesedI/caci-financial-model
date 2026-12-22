@@ -38,6 +38,16 @@ Base sales grow **6.0%** against calendar 2026, which combines three reported qu
 
 Check **Summary rows 114–129** for funding and cost exposure. At FY26 mix, an unrecovered 0.5% cost overrun on fixed-price sales reduces EBIT by $16.1M. In a separate stress, losing 10% of sales outside the June cohort leaves $771.5M of EBIT if indirect costs stay fixed, versus $904.2M if those costs scale down.
 
+## What would change my recommendation?
+
+**Funding.** If receivables sales stop, the December buffer falls to $45.7M. Each extra day ties up $26.8M. Borrowing begins after **1.70 days**. On a copy, set Drivers F20 to zero and try one and two days in D135. Confirm both the borrowing amount and the remaining line. Invalid renewal flags trigger runoff and a failed control.
+
+**Order conversion.** Compare October 2026 through September 2027 on the same $10,477.2M sales base. The June cohort accounts for $5,152.0M (49.2%). September RPO of $14,300.0M at 43% conversion implies $6,149.0M (58.7%). Timing and scope can change. Do not add the cohorts or book their difference as new business. I would ask program leads for funded start dates and staffing to support the $355.8M Base premium.
+
+**Cash quality.** Of the $339.7M increase in FY June 2026 operating cash, $36.0M came from earnings, $172.4M from the deferred tax adjustment, $70.2M from receivables and $61.0M from other movements. I would avoid extrapolating tax and collection timing.
+
+**Cost flexibility.** With half of indirect costs fixed, the shortfall above leaves $837.8M of EBIT. Drivers D183 is an assumption to replace with cost pool evidence. Summary rows 130–159 contain these comparisons.
+
 ## Methodology
 
 - **Revenue.** Each open quarter starts with the corresponding prior-year quarter. Organic growth applies to that base. The acquisition adjustment covers missing ownership days only. The June 2026 obligation balance tracks how much of the plan is contracted. Adding it to projected sales would double count revenue.
@@ -57,6 +67,10 @@ Check **Summary rows 114–129** for funding and cost exposure. At FY26 mix, an 
 | Liquidity | $150M cash floor, 5.18% revolver cost | The floor drives borrowing. The model assumes refinancing at maturity and no discretionary cash deployment. |
 
 The site shows a snapshot of the recalculated workbook. Use Excel for custom assumptions. Presentation pages show USD millions and the statements use USD thousands. See the [model guide](documents/Model_Guide.pdf) for definitions and the quarterly update process.
+
+## Quarterly handoff
+
+FP&A archives the forecast before loading the next standalone quarter. The controller checks the source, the close marker and the reported series. Treasury verifies weekly liquidity before authorizing commitments. Check Drivers D184 for invalid entries and resolve any failed control before distribution.
 
 ## Using the review materials
 
