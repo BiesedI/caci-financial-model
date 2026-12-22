@@ -2,7 +2,7 @@
 
 **Illia Biesiedin** · Independent case study · 22 December 2026 · Built with AI assistance
 
-[Live dashboard](https://biesedi.github.io/caci-fpa-model/) · [Excel model](CACI_FPA_Model.xlsx) · [CFO memo](documents/Variance_Memo.pdf) · [Model guide](documents/Model_Guide.pdf)
+[Live dashboard](https://biesedi.github.io/caci-financial-model/) · [Excel model](CACI_FPA_Model.xlsx) · [CFO memo](documents/Variance_Memo.pdf) · [Model guide](documents/Model_Guide.pdf)
 
 **How much credit would CACI need if receivables funding stopped and customers paid ten days later?** The December stress requires **$222.5M to $311.1M**, including a proposed **$150.0M cash reserve**. The lower draw uses 15.9% of the $1,395.0M undrawn in September. Without the reserve it falls to $72.5M. Both fit the reported line. Weekly lows and current availability still need confirmation.
 
