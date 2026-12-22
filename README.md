@@ -1,83 +1,42 @@
 # CACI International | Quarterly FP&A model
 
-**Illia Biesiedin** · Independent financial modeling case study · 19 December 2026
+**Illia Biesiedin** · Independent case study · 22 December 2026 · Built with ChatGPT assistance
 
-[Explore the live model](https://biesedi.github.io/caci-fpa-model/) · [Download Excel](https://biesedi.github.io/caci-fpa-model/CACI_FPA_Model.xlsx) · [View the Dashboard PDF](Dashboard.pdf) · [Read the variance memo](documents/Variance_Memo.pdf)
+[Live dashboard](https://biesedi.github.io/caci-fpa-model/) · [Excel model](CACI_FPA_Model.xlsx) · [CFO memo](documents/Variance_Memo.pdf) · [Model guide](documents/Model_Guide.pdf)
 
-**How much credit would CACI need if its receivables facility expired and customers paid ten days later?** In my December 2026 stress case, cash falls to a **$72.5M deficit** before financing. A **$222.5M revolver draw** restores the $150.0M reserve. Quarter-end liquidity depends on borrowing. Weekly lows remain unknown.
+**How much credit would CACI need if receivables funding stopped and customers paid ten days later?** The December stress requires **$222.5M to $311.1M**, including a proposed **$150.0M cash reserve**. The lower draw uses 15.9% of the $1,395.0M undrawn in September. Without the reserve it falls to $72.5M. Both fit the reported line. Weekly lows and current availability still need confirmation.
 
-**My recommendation** is to confirm access to the line before committing cash. Keep 5% organic growth as a provisional planning case and size spending commitments against 2.1% until program leads substantiate funded start dates, staffing and award timing.
+The last documented MARPA term ran through 18 December. Renewal remains unverified. Confirm the agreement and bank receipts before committing cash.
 
-## What I built
+[![Quarterly sales, margin, cash and debt forecast](images/Dashboard.png)](Dashboard.pdf)
 
-I reconstructed a quarterly three-statement model from public filings, traced how a cash plug concealed errors in an earlier model, and tested whether those errors could recur. I separated the six-month fiscal transition from full December years and modeled how receivables, principal payments and refinancing change cash requirements. The [defect log](documents/Defect_Log.pdf) and [variance memo](documents/Variance_Memo.pdf) show the technical investigation and the recommendation I would bring to management.
+## Where the forecast differs from management
 
-[![Excel Dashboard comparing growth paths, operating margin, contracted work, debt, liquidity and cash flows](images/Dashboard.png)](Dashboard.pdf)
+The [October release](https://www.sec.gov/Archives/edgar/data/16058/000162828026066740/fy27-q1caci20261021ex991.htm) raised sales guidance. The June 2027 comparison is inferred from the [call](https://www.fool.com/earnings/call-transcripts/2026/10/22/caci-caci-q1-2027-earnings-call-transcript/), where management expected to provide new calendar targets in February. The model separates the six-month transition from full December years.
 
-## A five-minute review
-
-| Question | Where to look | What to try |
-| --- | --- | --- |
-| How sensitive is the plan? | **Forecast** on the [live site](https://biesedi.github.io/caci-fpa-model/) | Switch between 5.0% and 2.1%. Follow revenue, profit and cash through 2030. |
-| What could force a draw on the credit line? | **Stress tests** | Choose the case where receivables funding ends and collections slip ten days. Compare cash before the draw, borrowing and unused capacity. |
-| How do the statements connect? | **Drivers → Schedules → Cash Flow → Balance Sheet** in Excel | Change the scenario in `Drivers!D6` on a copy. Trace receivables and debt to cash, then inspect **Checks**. |
-| How would I explain the result to management? | [Variance memo](documents/Variance_Memo.pdf) | Review the earnings and cash drivers and the distinction between filed results and an **UNVERIFIED** estimate from my earlier workbook. |
-
-## How to challenge the forecast
-
-| FY December 2027 | Base | Growth only | Full Downside |
+| Twelve months to June | Base | October outlook | Below midpoint or target |
 |---|---:|---:|---:|
-| Organic growth | 5.0% | 2.1% | 2.1% |
-| Sales | $10,600.5M | $10,244.8M | $10,244.8M |
-| Operating income | $980.3M | $937.4M | $886.2M |
-| Closing cash | $1,247.7M | $1,267.2M | $806.9M |
+| Sales | $10,353.5M | $10,700.0M–$10,900.0M | $446.5M |
+| GAAP net income | $523.2M | $579.0M–$599.0M | $65.8M |
+| Operating cash excluding MARPA | $770.6M | $1,015.0M | $244.4M |
+| Comparable free cash flow | $672.6M | At least $900.0M | $227.4M |
 
-The growth-only path starts FY27 with $20.6M more cash from the transition. Its year-end advantage narrows to $19.5M and reverses by FY30. Full Downside adds cost pressure, five collection days and loss of receivables funding. In Excel, switch **Drivers D6** to Upside and verify that the FY27 headline and Summary both show $10,872.9M.
+The reported-basis forecast of $689.0M includes $16.5M of September MARPA cash. Lower capex offsets $17.0M of the operating cash gap. Management assumes $115.0M of tax benefits and a $40.0M refund. Check overlap with taxes already recognized before adjusting the plan.
 
-Base sales grow **6.0%** against calendar 2026, which combines three reported quarters and one estimate. The June 2026 remaining performance obligation cohort covers **40.5%** of the FY27 plan. The remaining $6,312.5M may include options and subsequent awards. Funded backlog increased from June to September, but the timing of work remains uncertain.
+## Three decisions to challenge
 
-Check **Summary rows 114–129** for funding and cost exposure. At FY26 mix, an unrecovered 0.5% cost overrun on fixed-price sales reduces EBIT by $16.1M. In a separate stress, losing 10% of sales outside the June cohort leaves $771.5M of EBIT if indirect costs stay fixed, versus $904.2M if those costs scale down.
+- **Growth.** Each open quarter builds on year-earlier sales plus missing acquisition days. June obligations measure coverage. [Management](https://filecache.investorroom.com/mr5ir_caci/539/CACI%20Investor%20Presentation%20-%20October%202026%20-%20FINAL.pdf) expects 94% from existing programs and about $450.0M acquired revenue versus $374.2M modeled. Keep 5% provisional and commit at 2.1% until program owners document funded starts.
+- **Collections.** June ratios imply $310.3M December operating cash versus $154.2M last December. Carrying September ratios gives $221.7M. The runoff buffer spans zero to 1.70 days. Plan around the larger draw until payroll and invoice dates support faster normalization.
+- **Debt.** Base retains cash pending authorization. Repaying $605.0M of revolving debt could save $31.3M annually before fees and lost yield. Check maturities and restricted cash first.
 
-## What would change my recommendation?
+## Authorship and controls
 
-**Funding.** If receivables sales stop, the December buffer falls to $45.7M. Each extra day ties up $26.8M. Borrowing begins after **1.70 days**. On a copy, set Drivers F20 to zero and try one and two days in D135. Confirm both the borrowing amount and the remaining line. Invalid renewal flags trigger runoff and a failed control.
+I supplied the original workbook, set the decision and challenged the assumptions. ChatGPT assisted with reconstruction, formulas, testing, analysis, writing and publication. The [defect log](documents/Defect_Log.pdf) records the self-review. Independent review remains necessary.
 
-**Order conversion.** Compare October 2026 through September 2027 on the same $10,477.2M sales base. The June cohort accounts for $5,152.0M (49.2%). September RPO of $14,300.0M at 43% conversion implies $6,149.0M (58.7%). Timing and scope can change. Do not add the cohorts or book their difference as new business. I would ask program leads for funded start dates and staffing to support the $355.8M Base premium.
+Why consider GPT-6.3 Astra for this work? Rebuilding linked formulas and repeating calculation tests benefit from spreadsheet automation. On [Excel Modeling Benchmark v1.1](https://www.vals-ai.com/benchmarks/emb-v1-1) on 21 December, Astra scored 78.23%, Claude Fable 5.2 scored 77.38% and Fable 5.1 scored 76.73%. These are external scores. The project checks rely on recalculation and deliberate edits.
 
-**Cash quality.** Of the $339.7M increase in FY June 2026 operating cash, $36.0M came from earnings, $172.4M from the deferred tax adjustment, $70.2M from receivables and $61.0M from other movements. I would avoid extrapolating tax and collection timing.
+The hidden Settings sheet holds constants. Peer valuation, internal budget, weekly bank balances and a signed forecast vintage await inputs.
 
-**Cost flexibility.** With half of indirect costs fixed, the shortfall above leaves $837.8M of EBIT. Drivers D183 is an assumption to replace with cost pool evidence. Summary rows 130–159 contain these comparisons.
-
-## Methodology
-
-- **Revenue.** Each open quarter starts with the corresponding prior-year quarter. Organic growth applies to that base. The acquisition adjustment covers missing ownership days only. The June 2026 obligation balance tracks how much of the plan is contracted. Adding it to projected sales would double count revenue.
-- **Earnings and cash.** Cost ratios, scheduled depreciation and amortization, interest and tax determine profit. Working capital converts profit to cash. Capital spending, debt maturities and revolver activity determine closing cash, which feeds the balance sheet. Cash is never a balancing plug.
-- **Quarterly updates.** The September 2026 quarter is the last reported quarter in this release. The six months from July to December 2026 are a transition period. Forecasts use December year ends through 2030. A separate June view supports comparison with guidance, whose timing remains unverified.
-- **Controls.** The workbook tests 26 control families. I checked each family by redirecting its inputs to blanks on disposable copies. Each triggered its own control and the master. The [defect log](documents/Defect_Log.pdf) explains the errors that motivated these tests. Accounting checks cannot validate the commercial assumptions.
-
-## Key assumptions to challenge
-
-| Driver | Base | Why it matters |
-| --- | ---: | --- |
-| Organic growth | 5.0% | Planning judgment. The slower case uses 2.1% from the September quarter. |
-| Direct and indirect costs | 66.8% and 21.02% of sales | Annual cost relationships anchor margin. Contract mix and overruns can change it. |
-| Effective tax rate | 24.5% | Changes the conversion of pretax income into earnings. |
-| Gross collection period | 74 days | Slower collection increases funding needs. |
-| Receivables sales (MARPA) | Renewal assumed | Renewal is unverified. The stress cases test loss of funding. |
-| Liquidity | $150M cash floor, 5.18% revolver cost | The floor drives borrowing. The model assumes refinancing at maturity and no discretionary cash deployment. |
-
-The site shows a snapshot of the recalculated workbook. Use Excel for custom assumptions. Presentation pages show USD millions and the statements use USD thousands. See the [model guide](documents/Model_Guide.pdf) for definitions and the quarterly update process.
-
-## Quarterly handoff
-
-FP&A archives the forecast before loading the next standalone quarter. The controller checks the source, the close marker and the reported series. Treasury verifies weekly liquidity before authorizing commitments. Check Drivers D184 for invalid entries and resolve any failed control before distribution.
-
-## Using the review materials
-
-The [model guide](documents/Model_Guide.pdf) covers ownership and the quarterly close. The [practice files and question bank](https://biesedi.github.io/caci-fpa-model/) are optional training material under Documents. The synthetic example is separate from the CACI forecast.
-
-## Sources and scope
-
-[Annual Form 10-K](https://www.sec.gov/Archives/edgar/data/16058/000162828026054195/caci-20260630.htm) · [September Form 10-Q](https://www.sec.gov/Archives/edgar/data/16058/000162828026066827/caci-20260930.htm)
+[10-K](https://www.sec.gov/Archives/edgar/data/16058/000162828026054195/caci-20260630.htm) · [10-Q](https://www.sec.gov/Archives/edgar/data/16058/000162828026066827/caci-20260930.htm)
 
 Independent educational analysis built from CACI International's public SEC filings. Not affiliated with, reviewed or endorsed by CACI. Not investment advice.
