@@ -1,6 +1,6 @@
 # CACI International | Quarterly FP&A model
 
-**Illia Biesiedin** · Independent case study · 22 December 2026 · Built with ChatGPT assistance
+**Illia Biesiedin** · Independent case study · 22 December 2026 · Built with AI assistance
 
 [Live dashboard](https://biesedi.github.io/caci-fpa-model/) · [Excel model](CACI_FPA_Model.xlsx) · [CFO memo](documents/Variance_Memo.pdf) · [Model guide](documents/Model_Guide.pdf)
 
