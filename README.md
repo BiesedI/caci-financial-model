@@ -6,10 +6,6 @@
 
 **How much credit would CACI need if receivables funding stopped and customers paid ten days later?** The December stress requires **$222.5M to $311.1M**, including a proposed **$150.0M cash reserve**. The lower draw uses 15.9% of the $1,395.0M undrawn in September. Without the reserve it falls to $72.5M. Both fit the reported line. Weekly lows and current availability still need confirmation.
 
-The last documented MARPA term ran through 18 December. Renewal remains unverified. Confirm the agreement and bank receipts before committing cash.
-
-[![Quarterly sales, margin, cash and debt forecast](images/Dashboard.png)](Dashboard.pdf)
-
 ## Where the forecast differs from management
 
 The [October release](https://www.sec.gov/Archives/edgar/data/16058/000162828026066740/fy27-q1caci20261021ex991.htm) raised sales guidance. The June 2027 comparison is inferred from the [call](https://www.fool.com/earnings/call-transcripts/2026/10/22/caci-caci-q1-2027-earnings-call-transcript/), where management expected to provide new calendar targets in February. The model separates the six-month transition from full December years.
